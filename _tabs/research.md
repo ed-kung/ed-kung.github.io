@@ -18,13 +18,15 @@ My academic research focuses on urban and real estate economics. Here you can fi
 [Micropayments and user behavior on digital platforms: Evidence from a Bitcoin-based discussion forum](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6556022){:target="_blank"}<br>
 *with Keyan Kousha*<br>
 
-[Development Approval Times and New Housing Supply: Evidence from Los Angeles](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4872147){:target="_blank"}<br>
-*with Stuart Gabriel*<br>
-Forthcoming in **Journal of Urban Economics** (2026)
 
 ---
 
 # Published Papers
+
+
+[Development Approval Times and New Housing Supply: Evidence from Los Angeles](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4872147){:target="_blank"}<br>
+*with Stuart Gabriel*<br>
+[**Journal of Urban Economics** (2026)](https://www.sciencedirect.com/science/article/pii/S0094119026000434?dgcid=coauthor){:target="_blank"}
 
 [Tackling the Housing Crisis: Streamlining to Increase Housing Production in Los Angeles](https://labusinesscouncil.org/wp-content/uploads/2023/05/FINAL-LABC-Housing-Study.pdf){:target="_blank"}<br>
 *with Stuart Gabriel*<br>
