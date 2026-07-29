@@ -15,7 +15,7 @@ My academic research focuses on urban and real estate economics. Here you can fi
 [Bureaucratic Capacity and Urban Planning: Evidence from Los Angeles](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6636058){:target="_blank"}<br>
 *with Stuart Gabriel and Joe Histen*<br>
 
-[Micropayments and user behavior on digital platforms: Evidence from a Bitcoin-based discussion forum](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6556022){:target="_blank"}<br>
+[Can Direct Micropayment Incentives Shape the Quality of Online Discourse?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6556022){:target="_blank"}<br>
 *with Keyan Kousha*<br>
 
 
